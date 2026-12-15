@@ -2,3 +2,4 @@
 # like resource groups in Azure, projects in GCP serve as a logical boundary for resources and services. 
 #They allow you to group related resources together, making it easier to manage permissions, monitor usage, and track costs.
 #Each project can have its own set of IAM roles and policies, enabling fine-grained access control for different users and teams. Additionally, projects can be linked to specific billing accounts, allowing for accurate cost tracking and reporting. Overall, projects are a fundamental organizational unit in GCP that help streamline resource management and governance.
+
