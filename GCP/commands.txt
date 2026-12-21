@@ -1,5 +1,22 @@
 ## project in gcp is a container for all resources and services in Google Cloud Platform (GCP). It provides a way to organize and manage your cloud resources, including virtual machines, storage buckets, databases, and more. Each project has a unique project ID and can be associated with billing accounts, IAM policies, and APIs. Projects are essential for resource isolation, access control, and billing management in GCP.
 # like resource groups in Azure, projects in GCP serve as a logical boundary for resources and services. 
+
 #They allow you to group related resources together, making it easier to manage permissions, monitor usage, and track costs.
 #Each project can have its own set of IAM roles and policies, enabling fine-grained access control for different users and teams. Additionally, projects can be linked to specific billing accounts, allowing for accurate cost tracking and reporting. Overall, projects are a fundamental organizational unit in GCP that help streamline resource management and governance.
 
+gcloud auth list --> lists all authenticated accounts
+gcloud config list --> lists all configured properties
+
+gcloud config set project <project-id> --> sets the project
+
+gcloud config get project --> gets the current project
+gsutil mb gs://<bucket-name> --> creates a bucket
+
+gsutil ls --> lists all buckets
+gsutil ls gs://<bucket-name> --> lists contents of a bucket
+gsutil cp <file> gs://<bucket-name> --> uploads a file to a bucket
+gsutil cp gs://<bucket-name>/<file> <local-path> --> downloads a file from a bucket
+gsutil rm gs://<bucket-name>/<file> --> deletes a file from a bucket
+gsutil mb gs://$DEVSHELL_PROJECT_ID --> creates a bucket with the project ID
+
+gclou
