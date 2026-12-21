@@ -19,4 +19,18 @@ gsutil cp gs://<bucket-name>/<file> <local-path> --> downloads a file from a buc
 gsutil rm gs://<bucket-name>/<file> --> deletes a file from a bucket
 gsutil mb gs://$DEVSHELL_PROJECT_ID --> creates a bucket with the project ID
 
-gclou
+gcloud compute instances list --> lists all instances
+gcloud compute instances create <instance-name> --zone=<zone> --> creates an instance
+gcloud compute instances delete <instance-name> --zone=<zone> --> deletes an instance
+gcloud compute instances start <instance-name> --zone=<zone> --> starts an instance
+gcloud compute instances stop <instance-name> --zone=<zone> --> stops an instance
+gcloud compute instances ssh <instance-name> --zone=<zone> --> connects to an instance
+zones to use: us-central1-a, us-central1-b, us-central1-c, us-central1-f
+
+## multiple instances 
+gcloud compute instances create instance-1 instance-2 --zone=us-central1-a --machine-type=e2-micro
+
+gcloud config set compute/zone us-central1-a # to set default zone
+gcloud config set compute/region us-central1 # to set default region
+
+gcloud compute instances list --zones=us-central1-a,us-central1-b # to list instances in multiple zones
