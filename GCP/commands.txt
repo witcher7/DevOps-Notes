@@ -6,12 +6,14 @@
 
 gcloud auth list --> lists all authenticated accounts
 gcloud config list --> lists all configured properties
-
+gcloud projects list --> to list all projects
+gcloud init --> to initialize gcloud SDK
+gcloud set account <account-email> --> to set the account
+gcloud config set account <account-email> --> to set the account
 gcloud config set project <project-id> --> sets the project
-
 gcloud config get project --> gets the current project
-gsutil mb gs://<bucket-name> --> creates a bucket
 
+gsutil mb gs://<bucket-name> --> creates a bucket
 gsutil ls --> lists all buckets
 gsutil ls gs://<bucket-name> --> lists contents of a bucket
 gsutil cp <file> gs://<bucket-name> --> uploads a file to a bucket
