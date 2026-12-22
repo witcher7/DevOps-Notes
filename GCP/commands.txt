@@ -35,3 +35,18 @@ gcloud config set compute/zone us-central1-a # to set default zone
 gcloud config set compute/region us-central1 # to set default region
 gcloud compute instances list --zones=us-central1-a,us-central1-b # to list instances in multiple zones
 gcloud compute instances list --project <project-id> # to list instances in a specific project
+
+
+Types of identities in google cloud
+> Google Account --> Represents a person or individual
+Call APIs and Login to console
+
+> Service Account --> Represents an application or service
+Can call APIs but cannot login to console
+
+> Google Group --> Represents a collection of Google Accounts
+Can be used to manage permissions for multiple users at once
+
+> Google Workspace --> Represents a collection of Google Accounts and Google Groups
+All members of a specified domain 
+> Can login to console and Call APIs
