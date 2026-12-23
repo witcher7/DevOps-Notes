@@ -50,3 +50,26 @@ Can be used to manage permissions for multiple users at once
 > Google Workspace --> Represents a collection of Google Accounts and Google Groups
 All members of a specified domain 
 > Can login to console and Call APIs
+
+
+### Types of Roles 
+> Primitive Roles --> Predefined roles in Google Cloud
+Spans across all services in Google Cloud
+Three roles:
+- Owner
+- Editor
+- Viewer
+
+> Predefined Roles --> Roles that are predefined by Google Cloud
+Narrower in scope, specific to a single service
+Hundreds of predefined roles available
+ex: roles/storage.admin, roles/compute.admin, etc.
+
+> Custom Roles --> Roles that are created by the user
+Can be created to meet specific needs
+
+> service.Resource Type.Verb 
+storage.buckets.create
+iam.serviceAccounts.create
+compute.disks.list
+bigquery.datasets.create
